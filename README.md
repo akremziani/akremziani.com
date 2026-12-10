@@ -1,9 +1,5 @@
 # Akrem Ziani
 
-Personal website for Akrem Ziani, founder of Onzaris.
+Personal website: bilingual SDR in Montreal.
 
 Live site: https://akremziani.com
-
-## About
-
-Akrem Ziani is the founder of [Onzaris](https://www.onzaris.com), a sports operations platform for leagues, clubs, tournaments, and officials.
