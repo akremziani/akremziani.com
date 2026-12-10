@@ -1,13 +1,13 @@
 # Akrem Ziani
 
-> Akrem Ziani is a bilingual (French/English) SDR in Montreal, Canada. 600+ sales calls, 25 students trained, a first paying client. He is looking for a full-time SDR, BDR or customer success role.
+> Akrem Ziani is a bilingual (French/English) SDR in Montreal, Canada. 600+ sales calls, 15 students trained, a first paying client. He is looking for a full-time SDR, BDR or customer success role.
 
 ## Facts
 
 - Full name: Akrem Ziani
 - Lives in: Montreal, Canada
 - Languages: French and English (works in both)
-- Lazo Growth (Jun 2024 – Jan 2026): marketing agency he founded; 600+ calls to local businesses, first paying client ($500), recruited and trained 25 students to make calls.
+- Lazo Growth (Jun 2024 – Jan 2026): marketing agency he founded; 600+ calls to local businesses, first paying client ($500), recruited and trained 15 students to make calls.
 - Onzaris (2026, project ended): sports league management software; MCP server shipped to production, built with Claude Code, directed by him.
 - Tools built with Claude Code (2026): CRM and email sending on Cloudflare, macOS dashboard, AI dictation app (Vocalype).
 - Lazo Webs (Oct 2022 – Jun 2024): websites for local businesses, while in high school.
