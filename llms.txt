@@ -1,17 +1,18 @@
 # Akrem Ziani
 
-> Akrem Ziani is a bilingual (French/English) SDR in Montreal, Canada. 600+ sales calls, 15 students trained, a first paying client. He is looking for a full-time SDR, BDR or customer success role.
+> I build AI products and I sell them. Creator of Onzaris, live in ChatGPT with an MCP server approved by OpenAI. 600+ B2B sales calls in French and English. Available now · Montréal, hybrid or remote.
 
-## Facts
+## Work
 
-- Full name: Akrem Ziani
-- Lives in: Montreal, Canada
-- Languages: French and English (works in both)
-- Lazo Growth (Jun 2024 – Jan 2026): marketing agency he founded; 600+ calls to local businesses, first paying client ($500), recruited and trained 15 students to make calls.
-- Onzaris (2026, project ended): sports league management software; MCP server shipped to production, built with Claude Code, directed by him.
-- Tools built with Claude Code (2026): CRM and email sending on Cloudflare, macOS dashboard, AI dictation app (Vocalype).
-- Lazo Webs (Oct 2022 – Jun 2024): websites for local businesses, while in high school.
-- Education: High School Diploma (DES), École secondaire Sophie-Barat, 2026.
+- Onzaris: sports operations platform (2026 · web, iOS, Android, ChatGPT). Next.js web app, Expo mobile app, Stripe payments, scheduling and referee assignment. Its MCP server lets ChatGPT act on real data with OAuth 2.1 + PKCE, role-based scopes, human confirmation and audit logging. Approved by OpenAI, live in ChatGPT.
+- Vocalype: voice assistant for notes and follow-ups (2026 · Windows and macOS). Desktop app (Tauri/Rust + React). Speak after a call and get clean notes and follow-up drafts.
+- Lazo Growth: marketing agency, founder (Jun 2024 – Jan 2026). 600+ B2B calls in French and English. Closed the first paying client ($500). Recruited and trained a team of students to make calls. Set up the CRM.
+- Lazo Webs: websites for local businesses (Oct 2022 – Jun 2024). Full cycle: finding clients, selling, building, delivering.
+
+## Links
+
+- Onzaris in ChatGPT: https://chatgpt.com/plugins/plugin_asdk_app_6ac007168d708191a44ef84cfd550d66
+- Demo: https://youtu.be/bJ2LqVTr1_I
 - Contact: akrem@akremziani.com · https://www.linkedin.com/in/akrem-ziani-678093408
 
 ## Pages

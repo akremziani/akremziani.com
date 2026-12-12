@@ -1,5 +1,5 @@
 # Akrem Ziani
 
-Personal website: bilingual SDR in Montreal.
+Personal website: AI products and B2B sales, Montréal (FR/EN).
 
-Live site: https://akremziani.com
+Live site: https://www.akremziani.com
