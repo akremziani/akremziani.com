@@ -1,5 +1,5 @@
 # Akrem Ziani
 
-Personal website: AI products and B2B sales, Montréal (FR/EN).
+Personal website of Akrem Ziani, founder of Onzaris, Montréal (FR/EN).
 
 Live site: https://www.akremziani.com

@@ -1,19 +1,17 @@
 # Akrem Ziani
 
-> I build AI products and I sell them. Creator of Onzaris, live in ChatGPT with an MCP server approved by OpenAI. 600+ B2B sales calls in French and English. Looking for: Applied AI / Forward Deployed Engineer. Montréal, Toronto, US or remote. Available now.
+> Founder of Onzaris, a sports operations platform live in ChatGPT with an MCP server approved by OpenAI. I build AI products and I sell them. Montréal.
 
-## Work
+## Projects
 
-- Onzaris: sports operations platform (2026 · web, iOS, Android, ChatGPT). Next.js web app, Expo mobile app, Stripe payments, scheduling and referee assignment. Its MCP server lets ChatGPT act on real data with OAuth 2.1 + PKCE, role-based scopes, human confirmation and audit logging. Approved by OpenAI, live in ChatGPT.
-- Vocalype: voice assistant for notes and follow-ups (2026 · Windows and macOS). Desktop app (Tauri/Rust + React). Speak after a call and get clean notes and follow-up drafts.
-- Lazo Growth: marketing agency, founder (Jun 2024 – Jan 2026). 600+ B2B calls in French and English. Closed the first paying client ($500). Recruited and trained a team of students to make calls. Set up the CRM.
-- Lazo Webs: websites for local businesses (Oct 2022 – Jun 2024). Full cycle: finding clients, selling, building, delivering.
+- Onzaris: sports operations platform (2026 · web, iOS, Android, ChatGPT). Scheduling, referee assignment and Stripe payments, on the web and on mobile. Its MCP server lets ChatGPT act on real data, with role-based permissions, human confirmation and an audit log. Approved by OpenAI, live in ChatGPT.
+- Vocalype: voice assistant for notes and follow-ups (2026 · Windows and macOS). Desktop app. Speak after a call and get clean notes and follow-up drafts.
+- Lazo Growth: marketing agency, founder (Jun 2024 – Jan 2026). I made 600+ B2B sales calls in French and English, signed our first paying client ($500), and built and trained a team of students.
+- Lazo Webs: websites for local businesses (Oct 2022 – Jun 2024). I found the clients, then sold, built and delivered their websites.
 
 ## Links
 
 - Onzaris in ChatGPT: https://chatgpt.com/plugins/plugin_asdk_app_6ac007168d708191a44ef84cfd550d66
-- Demo: https://youtu.be/bJ2LqVTr1_I
-- Resume (PDF): https://www.akremziani.com/assets/Akrem-Ziani-CV-EN.pdf · French: https://www.akremziani.com/assets/Akrem-Ziani-CV-FR.pdf
 - Contact: akrem@akremziani.com · https://www.linkedin.com/in/akrem-ziani-678093408
 
 ## Pages
